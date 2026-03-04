@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body{
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: #e5e7eb;
+}
+
+.bg-video{
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.bg-video iframe{
+  position: absolute;
+  top:50%;
+  left:50%;
+  width: 120%;
+  height: 120%;
+  transform: translate(-50%, -50%);
+  border: 0;
+  pointer-events: none;
+}
+
+.bg-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.75);
+  z-index: -1;
+}
+
+nav{
+  background-color: rgba(17, 24, 39, 0.9);
+  padding: 20px;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a{
+  text-decoration: none;
+  color: #38bdf8;
+  font-weight: 600;
+  margin: 0 20px;
+  transition: 0.25s ease;
+  font-size: 16px;
+}
+
+nav a:hover{
+  color: #e5e7eb;
+}
+
+h1{
+  color: #38bdf8;
+  letter-spacing: 2px;
+  margin-top: 40px;
+  text-transform: uppercase;
+}
+
+.content{
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px 60px;
+}
+
+h2{
+  color: #38bdf8;
+  margin: 30px 0 20px;
+}
+
+.officers-grid{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.officer-card{
+  flex: 1 1 200px;
+  background-color: #111827;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  transition: 0.25s ease;
+}
+
+.officer-card:hover{
+  background-color: #1f2937;
+  border: 1px solid rgba(56, 189, 248, 0.6);
+  transform: translateY(-5px);
+}
+
+.officer-emoji{
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.officer-name{
+  color: #38bdf8;
+  font-weight: 600;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.officer-position{
+  color: #9ca3af;
+  font-size: 14px;
+  margin-top: 5px;
+}
+</style>
+</head>
+<body>
+
+<div class="bg-video">
+  <iframe 
+    src="https://giphy.com/embed/l0HlDtKPoYJhTnj3i" 
+    frameborder="10" 
+    allowfullscreen>
+  </iframe>
+</div>
+
+<div class="bg-overlay"></div>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="officers.html">Officers</a>
+  <a href="gallery.html">Gallery</a>
+</nav>
+
+<div class="content">
+  <h1>Our Officers</h1>
+  <h2>Meet the Team</h2>
+  
+  <div class="officers-grid">
+    <div class="officer-card">
+      <div class="officer-emoji">👨‍💼</div>
+      <div class="officer-name">John Doe</div>
+      <div class="officer-position">Section President</div>
+    </div>
+
+    <div class="officer-card">
+      <div class="officer-emoji">👩‍💼</div>
+      <div class="officer-name">Jane Smith</div>
+      <div class="officer-position">Vice President</div>
+    </div>
+
+    <div class="officer-card">
+      <div class="officer-emoji">👨‍💻</div>
+      <div class="officer-name">Mark Johnson</div>
+      <div class="officer-position">Secretary</div>
+    </div>
+
+    <div class="officer-card">
+      <div class="officer-emoji">👩‍💻</div>
+      <div class="officer-name">Sarah Williams</div>
+      <div class="officer-position">Treasurer</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

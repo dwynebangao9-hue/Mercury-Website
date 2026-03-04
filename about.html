@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body{
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: #e5e7eb;
+}
+
+.bg-video{
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.bg-video iframe{
+  position: absolute;
+  top:50%;
+  left:50%;
+  width: 120%;
+  height: 120%;
+  transform: translate(-50%, -50%);
+  border: 0;
+  pointer-events: none;
+}
+
+.bg-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.75);
+  z-index: -1;
+}
+
+nav{
+  background-color: rgba(17, 24, 39, 0.9);
+  padding: 20px;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a{
+  text-decoration: none;
+  color: #38bdf8;
+  font-weight: 600;
+  margin: 0 20px;
+  transition: 0.25s ease;
+  font-size: 16px;
+}
+
+nav a:hover{
+  color: #e5e7eb;
+}
+
+h1{
+  color: #38bdf8;
+  letter-spacing: 2px;
+  margin-top: 40px;
+  text-transform: uppercase;
+}
+
+.content{
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px 60px;
+}
+
+.section-box{
+  background-color: #111827;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 10px;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  text-align: left;
+  transition: 0.25s ease;
+}
+
+.section-box:hover{
+  background-color: #1f2937;
+  border: 1px solid rgba(56, 189, 248, 0.6);
+}
+
+.section-box h2{
+  color: #38bdf8;
+  margin-top: 0;
+}
+
+.section-box p{
+  line-height: 1.6;
+  font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<div class="bg-video">
+  <iframe 
+    src="https://giphy.com/embed/b4cHOPvKsX8He" 
+    frameborder="0" 
+    allowfullscreen>
+  </iframe>
+</div>
+
+<div class="bg-overlay"></div>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="officers.html">Officers</a>
+  <a href="gallery.html">Gallery</a>
+</nav>
+
+<div class="content">
+  <h1>About Mercury</h1>
+  
+  <div class="section-box">
+    <h2>Who We Are</h2>
+    <p>Mercury is the Grade 10 section of our school. We are a group of dedicated students working together to achieve academic excellence and build lasting friendships. Like the planet Mercury, we are swift, brilliant, and always moving forward.</p>
+  </div>
+
+  <div class="section-box">
+    <h2>Our Mission</h2>
+    <p>To foster a supportive community where every student can thrive academically and personally. We believe in teamwork, innovation, and pushing our limits to achieve our goals.</p>
+  </div>
+
+  <div class="section-box">
+    <h2>Our Values</h2>
+    <p>Excellence, Integrity, Collaboration, and Growth. These values guide us every day as we strive to be better versions of ourselves.</p>
+  </div>
+</div>
+
+</body>
+</html>
